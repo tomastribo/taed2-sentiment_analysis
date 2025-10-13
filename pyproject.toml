@@ -17,10 +17,12 @@ classifiers = [
 ]
 dependencies = [
     "codecarbon>=3.0.5",
+    "great-expectations>=0.18.8",
     "loguru",
     "mkdocs",
     "pandas>=2.3.2",
     "pip",
+    "pyarrow>=21.0.0",
     "python-dotenv",
     "ruff",
     "tqdm",
